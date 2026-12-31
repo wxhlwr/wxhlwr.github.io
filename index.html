@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首页 - 我的个人网站</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="nav-inner">
+            <div class="brand">我的个人网站</div>
+            <nav class="main-nav">
+                <a href="index.html" class="active">首页</a>
+                <a href="about.html">个人介绍</a>
+                <a href="projects.html">项目作品</a>
+                <a href="contact.html">联系我</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card hero">
+            <div class="avatar">
+                <!-- 把本人照片命名为 photo.jpg 放到 assets/images/ 目录即可显示；
+                     未放照片时自动显示姓氏占位 -->
+                <img src="assets/images/photo.jpg" alt="本人照片"
+                     onerror="this.style.display='none';">
+                毛
+            </div>
+            <div class="hero-text">
+                <div class="name">毛利文</div>
+                <p class="meta">昆明理工大学 · 通信工程专业 · 2026 级本科生</p>
+                <p>你好！我是一名正在学习编程与通信专业知识的大学生。平时喜欢阅读、整理学习笔记，也会把课程作业做成网页展示出来。</p>
+                <p>在这里可以了解我的学习经历、课程作品和联系方式。</p>
+                <div class="quick-links">
+                    <a class="btn" href="about.html">了解我</a>
+                    <a class="btn btn-outline" href="projects.html">查看作品</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>我的兴趣方向</h2>
+            <ul>
+                <li><strong>编程实践：</strong>Python、C 语言基础，能够完成课程实验与简单小程序。</li>
+                <li><strong>专业学习：</strong>高等数学、通信工程基础课程，关注信号处理与通信原理。</li>
+                <li><strong>阅读与写作：</strong>喜欢文学作品，曾完成《钢铁是怎样炼成的》读书分享网页。</li>
+                <li><strong>网页制作：</strong>学习 HTML、CSS 与 GitHub Pages 部署，能够独立制作静态网站。</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        © 2026 毛利文 · 昆明理工大学通信工程专业
+    </footer>
+</body>
+</html>
